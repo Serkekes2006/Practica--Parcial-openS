@@ -1,0 +1,97 @@
+.container {
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+.main-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.exam-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exam-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-patient-info {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f1f5f9;
+}
+
+.patient-photo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-right: 1rem;
+}
+
+.patient-name {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #1a202c;
+}
+
+.patient-details p {
+  margin: 0;
+  color: #4a5568;
+}
+
+.card-exam-details {
+  padding: 1rem;
+  flex-grow: 1;
+  color: #2d3748;
+}
+
+.card-exam-details p {
+  margin: 0.5rem 0;
+}
+
+.card-exam-details small {
+  color: #718096;
+}
+
+.card-footer {
+  padding: 1rem;
+  background-color: #007bff;
+  text-align: center;
+}
+
+.total-score {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.status-message {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  padding: 3rem;
+}
+
+.error {
+  color: #e53e3e;
+}

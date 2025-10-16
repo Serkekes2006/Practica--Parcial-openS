@@ -1,0 +1,19 @@
+{
+  "home": {
+    "content": "HIGN promueve la atención médica equitativa para los adultos\nmayores al educar a la fuerza laboral y a los futuros profesionales, informar las políticas, promover la\ninvestigación y brindar programas comunitarios."
+  },
+  "page-not-found": {
+    "title": "Página no encontrada",
+    "content": "La ruta <strong>{{ invalidPath }}</strong> es inválida.",
+    "go-home": "Ir a Inicio"
+  },
+  "option": {
+    "home": "Inicio",
+    "mental-stateexams": "Evaluaciones de Salud Mental"
+  },
+  "footer": {
+    "rights": "Derechos reservados.",
+    "powered-by": "Desarrollado por",
+    "and": "y"
+  }
+}

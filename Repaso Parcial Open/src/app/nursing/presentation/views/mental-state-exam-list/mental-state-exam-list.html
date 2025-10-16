@@ -1,0 +1,42 @@
+<div class="container">
+  <h1 class="main-title">Mental State Exams</h1>
+
+  @if (loading()) {
+    <p class="status-message">Loading exams...</p>
+  }
+  @if (error(); as errorMessage) {
+    <p class="status-message error">Failed to load exams: {{ errorMessage }}</p>
+  }
+
+  @if (!loading() && !error()) {
+    <div class="card-grid">
+      @for (exam of mentalStateExams(); track exam.id) {
+        <div class="exam-card">
+          <div class="card-patient-info">
+            <img [src]="exam.patient?.photoUrl" alt="Patient Photo" class="patient-photo" />
+            <div class="patient-details">
+              <h2 class="patient-name">{{ exam.patient?.fullName || 'N/A' }}</h2>
+              <p><strong>Born:</strong> {{ exam.patient?.birthDate | date:'longDate' }}</p>
+            </div>
+          </div>
+
+          <div class="card-exam-details">
+            <p><strong>Exam Date:</strong> {{ exam.examDate | date:'longDate' }}</p>
+            <hr>
+            <p>
+              <strong>Examiner:</strong> {{ exam.examiner?.fullName || 'N/A' }}
+              <br>
+              <small>NPI: {{ exam.examiner?.nationalProviderIdentifier || 'N/A' }}</small>
+            </p>
+          </div>
+
+          <div class="card-footer">
+            <span class="total-score">Total Score: {{ exam.totalScore }}</span>
+          </div>
+        </div>
+      } @empty {
+        <p class="status-message">No mental state exams found.</p>
+      }
+    </div>
+  }
+</div>

@@ -1,0 +1,17 @@
+<mat-toolbar>
+  <mat-toolbar-row>
+    <img src="https://hign.org/sites/default/files/2022-01/HIGN-logo-1200.png" alt="Logo" style="height:40px; margin-right:8px;">
+    <div class="mat-spacer"></div>
+    @for (option of options; track option.label) {
+      <a mat-button [routerLink]="option.link" routerLinkActive="active">{{ option.label | translate }}</a>
+    }
+    <app-language-switcher/>
+
+  </mat-toolbar-row>
+</mat-toolbar>
+
+<div style="flex:1;">
+  <router-outlet/>
+</div>
+
+<app-footer-content/>

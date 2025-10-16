@@ -1,0 +1,19 @@
+{
+  "home": {
+    "content": "HIGN advances equitable health care for older adults by educating\nthe workforce and future professionals, informing policy, advancing research, and providing\ncommunity programs."
+  },
+  "page-not-found": {
+    "title": "Page not found",
+    "content": "The path <strong>{{ invalid_path }}</strong> is not valid.",
+    "go-home": "Go Home"
+  },
+  "option": {
+    "home": "Home",
+    "mental-stateexams": "Mental state exams"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "powered-by": "Powered by",
+    "and": "and"
+  }
+}
